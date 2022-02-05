@@ -17,10 +17,9 @@ that the particle has a total energy, which obeys:
 ![f3] which is a sum of the rest energy ![f4]
 and the kinetic energy.
 
-TEST ![f5]
+TEST <img src="https://render.githubusercontent.com/render/math?math=e^{i \pi} = -1">
 
 [f1]: http://chart.apis.google.com/chart?cht=tx&chl=m=\frac{m_0}{\sqrt{1-{\frac{v^2}{c^2}}}}
 [f2]: http://chart.apis.google.com/chart?cht=tx&chl=E_k=mc^2-m_0c^2
 [f3]: http://chart.apis.google.com/chart?cht=tx&chl=E=mc^2
 [f4]: http://chart.apis.google.com/chart?cht=tx&chl=m_0c^2 
-[f5]: http://render.githubusercontent.com/render/math?math=e^{i \pi} = -1
